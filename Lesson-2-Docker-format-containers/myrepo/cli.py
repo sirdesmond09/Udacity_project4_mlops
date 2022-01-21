@@ -11,6 +11,8 @@ from myrepolib.repomod import print_name
 from myrepolib import __version__
 
 
+import utils.transport
+import utils.session
 @click.version_option(__version__)
 @click.command()
 @click.option("--name", help="name to print")
